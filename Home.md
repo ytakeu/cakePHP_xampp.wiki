@@ -1,5 +1,3 @@
-{{toc}}
-
 Welcome to the cakePHP_xampp wiki!
 
 How to create "Ysong-site"

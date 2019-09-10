@@ -1,2 +1,3 @@
 - reference URL
+  - [Migrations \- 2\.x](https://book.cakephp.org/migrations/2.x/ja/#id3)
   - [CakePHP3のマイグレーションまとめ \- Qiita](https://qiita.com/ozawan/items/8144e02ca70519f3dcaf)
